@@ -1,0 +1,6 @@
+streamlit
+leafmap
+streamlit-folium
+folium
+geopandas
+scikit-learn
