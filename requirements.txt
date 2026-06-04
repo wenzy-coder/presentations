@@ -1,0 +1,11 @@
+streamlit
+leafmap
+streamlit-folium
+folium
+geopandas
+pandas
+numpy
+scikit-learn
+shapely
+fiona
+pyogrio
